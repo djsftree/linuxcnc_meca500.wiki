@@ -5,10 +5,9 @@ Welcome to the linuxcnc_meca500 wiki!
 Welcome to the linuxcnc_meca500 wiki!
 
 Tasks
-
 1). go through and check ini and hal files
-
 2). look at finishing the "meca500.comp" with a  view to add correct startup and homing procedure from eStop.
+3). review kinematics, pyvcp.xml, vismach and connect the models up correctly to gui and joints etc.
 
 safty chain (estop btn, power_on btn implemented in hardware)
 
