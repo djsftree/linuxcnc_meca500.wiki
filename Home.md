@@ -28,4 +28,38 @@ when status.homed
     vel-command 21
     motion.set-point 1
     motion.move-id 0
+
+
+
+{normal .comp headers, as you have}
+pin out signed state;
+pin out float timer;
+...
+FUNCTION(_){
+...
+switch (state){
+case 0: // waiting
+  if (! enable) return;
+  output_1 = 1;
+  timer = 1000;
+  state = 1;
+  break;
+case 1:
+  timer -= fperiod;
+  if (timer > 0) return;
+  output_2 = 1;
+  timer =  1500;
+  state = 2;
+  break;
+case 2:
+  timer -= fperiod;
+  if (timer > 0) return;
+ output_3 = 1;
+  timer = 500;
+  state = 3;
+. break;
+case 3:
+...
+
+
 ```
